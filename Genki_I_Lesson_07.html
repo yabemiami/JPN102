@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genki I - Lesson 7 (Family Picture)</title>
+<style>
+:root {
+  --rose-fg: #b34155; --rose-bg: #f7d8de; --rose-light: #fce8eb;
+  --green-fg: #2f7d3e; --green-bg: #cce8d1; --green-light: #e8f4eb;
+  --blue-fg: #2a4f7c; --blue-bg: #d4dfee; --blue-light: #ecf1f8;
+  --orange-fg: #b35900; --orange-bg: #ffd9a8; --orange-light: #fff1de;
+  --purple-fg: #6b3fa0; --purple-bg: #e0d4ef; --purple-light: #f3edfa;
+  --ink: #1a1a1a; --ink-soft: #555;
+}
+* { box-sizing: border-box; }
+body { font-family: "Hiragino Sans","Yu Gothic","Noto Sans CJK JP","Helvetica Neue",Arial,sans-serif; color: var(--ink); margin: 0; background: #f4f4f6; line-height: 1.55; }
+.deck-head { background: var(--rose-fg); color: white; padding: 18px 28px; }
+.deck-head h1 { margin: 0; font-size: 1.6rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.deck { max-width: 1100px; margin: 0 auto; padding: 24px 16px 48px; }
+.slide { background: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); padding: 24px 28px; margin-bottom: 28px; position: relative; }
+.frametitle { font-size: 1.35rem; font-weight: 700; color: var(--rose-fg); border-bottom: 2px solid var(--rose-bg); padding-bottom: 10px; margin: 0 0 16px; white-space: nowrap; overflow-x: auto; overflow-y: hidden; }
+.alertblock, .exampleblock, .blockbox, .practiceblock, .kanjiblock { border-radius: 6px; margin: 14px 0; overflow: hidden; }
+.alertblock { background: var(--rose-light); border: 1px solid var(--rose-bg); }
+.alertblock > .block-title { background: var(--rose-fg); color: white; }
+.exampleblock { background: var(--green-light); border: 1px solid var(--green-bg); }
+.exampleblock > .block-title { background: var(--green-fg); color: white; }
+.blockbox { background: var(--blue-light); border: 1px solid var(--blue-bg); }
+.blockbox > .block-title { background: var(--blue-fg); color: white; }
+.practiceblock { background: var(--orange-light); border: 1px solid var(--orange-bg); }
+.practiceblock > .block-title { background: var(--orange-fg); color: white; }
+.kanjiblock { background: var(--purple-light); border: 1px solid var(--purple-bg); }
+.kanjiblock > .block-title { background: var(--purple-fg); color: white; }
+.block-title { padding: 6px 12px; font-weight: 600; font-size: 0.95rem; }
+.block-body { padding: 12px 16px; font-size: 0.93rem; }
+.block-body p { margin: 0.4em 0; }
+.block-body ul, .block-body ol { margin: 0.45em 0 0.45em 0; padding-left: 1.6em; }
+.block-body li { margin: 0.28em 0; }
+.item-label { display: inline-block; min-width: 1.5em; font-weight: 600; color: var(--ink-soft); margin-right: 0.4em; }
+ul.itm li::marker { color: var(--rose-fg); }
+ol.enum li::marker { font-weight: 600; color: var(--ink-soft); }
+.c-red { color: #d23047; font-weight: 600; }
+.c-blue { color: #2a59a8; font-weight: 600; }
+.c-brown { color: #8a5a2b; font-weight: 600; }
+.sc { font-variant: small-caps; font-size: 0.85em; letter-spacing: 0.05em; }
+s { text-decoration: line-through; text-decoration-color: #c33; text-decoration-thickness: 2px; }
+sub, sup { font-size: 0.7em; }
+.fmb { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-weight: 600; padding: 0 2px; }
+.framebox { display: inline-block; border: 1.5px solid var(--ink); border-radius: 3px; padding: 1px 6px; font-weight: 600; background: white; }
+ruby rt { font-size: 0.55em; color: var(--ink-soft); }
+.multicols { columns: 2; column-gap: 1.4em; }
+.multicols-2 { columns: 2; }
+.multicols-3 { columns: 3; }
+.multicols-4 { columns: 4; }
+ul.multicols-2, ol.multicols-2 { columns: 2; column-gap: 1.4em; }
+ul.multicols-3, ol.multicols-3 { columns: 3; column-gap: 1.2em; }
+ul.multicols-2 li, ol.multicols-2 li,
+ul.multicols-3 li, ol.multicols-3 li { break-inside: avoid-column; }
+.multicols ul, .multicols ol { break-inside: avoid-column; margin-top: 0; }
+.multicols li { break-inside: avoid-column; }
+.cols-wrap { display: flex; gap: 12px; flex-wrap: wrap; }
+.col { flex: 1 1 40%; }
+.minipage { display: inline-block; vertical-align: top; }
+.center { text-align: center; }
+.spts { font-size: 0.78em; }
+.fns  { font-size: 0.86em; }
+.small { font-size: 0.92em; }
+.large { font-size: 1.1em; }
+.Large { font-size: 1.25em; }
+table.tex-table { border-collapse: collapse; margin: 6px 0; font-size: 0.88em; }
+table.tex-table th, table.tex-table td { border: 1px solid #999; padding: 4px 8px; vertical-align: middle; text-align: center; }
+table.tex-table th { background: #f4f4f4; font-weight: 600; }
+.writing-line { height: 1px; background: #b88a4a; margin: 18px 0; }
+.practice-body { padding-top: 4px; padding-bottom: 4px; }
+.slide-counter { position: absolute; bottom: 8px; right: 14px; font-size: 0.78rem; color: var(--ink-soft); }
+.nav-bar { position: sticky; top: 0; background: rgba(255,255,255,0.96); border-bottom: 1px solid #ddd; padding: 8px 16px; z-index: 100; font-size: 0.85rem; }
+.nav-bar a { color: var(--rose-fg); margin-right: 14px; text-decoration: none; font-weight: 500; white-space: nowrap; }
+.nav-bar a:hover { text-decoration: underline; }
+
+.brace-group {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+  padding: 0.2em 1.0em;
+  margin: 0.1em 0;
+  vertical-align: middle;
+}
+.brace-group > * {
+  display: inline-block;
+}
+.brace-group::before,
+.brace-group::after {
+  content: "";
+  position: absolute;
+  top: 0.1em;
+  bottom: 0.1em;
+  width: 0.9em;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  pointer-events: none;
+}
+.brace-group::before {
+  left: 0;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 100' preserveAspectRatio='none'><path d='M 9 0 C 6 0 5 2 5 8 V 45 C 5 48 4 50 0 50 C 4 50 5 52 5 55 V 92 C 5 98 6 100 9 100' stroke='%231a1a1a' stroke-width='0.9' fill='none' /></svg>");
+}
+.brace-group::after {
+  right: 0;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 100' preserveAspectRatio='none'><path d='M 1 0 C 4 0 5 2 5 8 V 45 C 5 48 6 50 10 50 C 6 50 5 52 5 55 V 92 C 5 98 4 100 1 100' stroke='%231a1a1a' stroke-width='0.9' fill='none' /></svg>");
+}
+.brace-group table.tex-table { border: none; }
+.brace-group table.tex-table th,
+.brace-group table.tex-table td { border: none; padding: 0 8px; text-align: left; }
+
+.kanji-grid { display: flex; flex-wrap: wrap; gap: 12px; margin: 8px 0 4px; padding: 0; list-style: none; }
+.kanji-grid li { display: inline-flex; flex-direction: column; align-items: center; padding: 8px 10px 4px; background: white; border: 1px solid var(--purple-bg); border-radius: 6px; min-width: 52px; }
+.kanji-grid a.k { color: var(--purple-fg); text-decoration: none; font-size: 1.7rem; font-weight: 600; line-height: 1; padding: 2px 4px; border-radius: 3px; transition: background 0.15s; }
+.kanji-grid a.k:hover { background: var(--purple-bg); }
+.kanji-grid .gnum { font-size: 0.62rem; color: var(--ink-soft); margin-top: 4px; }
+.tex-image { max-width: 100%; height: auto; display: block; margin: 8px auto; }
+.bare-block { margin: 14px 0; }
+.bare-block > .block-body { padding: 4px 4px; }
+@media (max-width: 600px) {
+  .frametitle { font-size: 1.05rem; }
+  .deck-head h1 { font-size: 1.2rem; }
+  .deck { padding: 12px 8px 32px; }
+  .slide { padding: 16px 14px; }
+}
+
+.practice-list { margin: 6px 0 0 1.4em; padding: 0; }
+.practice-list li { margin: 8px 0; }
+.blank { display: inline-block; min-width: 240px; border-bottom: 1px solid #b88a4a; height: 1.2em; vertical-align: bottom; }
+</style>
+</head>
+<body>
+<header class="deck-head"><h1>Genki I - Lesson 7 (Family Picture)</h1></header>
+<nav class="nav-bar"><a href="#s1">Slide 7.1</a><a href="#s2">Slide 7.2</a><a href="#s3">Slide 7.3</a><a href="#s4">Slide 7.4</a><a href="#s5">Slide 7.5</a><a href="#s6">Slide 7.6</a></nav>
+<main class="deck">
+<section class='slide' id='s1'>
+<h2 class='frametitle'>7.1: <strong class='fmb'>V.て</strong>+いる・います</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'><strong class='fmb'>V.て</strong>+います expressions convey various interpretations based on the verb's event structure:
+Event Structures:
+<ol class='enum'>
+<li>Continuous state verbs: ある/いる</li>
+<li><span class='c-red'>Activity</span> verbs: たべる/よむ/まつ</li>
+<li><span class='c-blue'>Chang-of-state</span> verbs:　きる-wear/もつ-have/しる-know/やせる-get.slim/ふとる-gain.weight</li>
+</ol>
+
+<strong class='fmb'>V.て</strong>+います interpretations:
+<ol class='enum'>
+<li>Continuous state verbs: n/a</li>
+<li><span class='c-red'>Activity</span> verbs → <span class='c-red'>Progressive</span>: たべています/よんでいます/まっています</li>
+<li><span class='c-blue'>Chang-of-state</span> verbs → <span class='c-blue'>Continued state</span>: きています/もっています/しっています/やせています</li>
+</ol></div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><ol class='enum'>
+<li>ボブは ハリーポッターを よんでいます。/Bob is reading a Harry Potter book.</li>
+<li>ボブは あかいコートを きています。/Bob is wearing a red coat.</li>
+</ol></div></div>
+<div class='blockbox'><div class='block-title'>Note:</div><div class='block-body'><span class='spts'>
+Most of the <strong class='fmb'>V.て</strong>+います expressions can be interpreted as a habitual expressions:
+
+<ol class='enum'>
+<li>ボブは さいきん ハリーポッターを よんでいます。/Bob is reading a Harry Potter book recently.</li>
+<li>ボブは よく あかいコートを きています。/Bob is wearing a red coat often.</li>
+</ol>
+</span></div></div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>1 / 6</div>
+</section>
+<section class='slide' id='s2'>
+<h2 class='frametitle'>7.2: 〜は 〜が ADJ</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'>Using a combination of 〜は and 〜が, you can describe a certain attribute of a thing/person:<br>
+<strong class='fmb'>Topic〜<span class='c-blue'>は</span> Subject〜<span class='c-red'>が</span> ADJ</strong></div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><ol class='enum multicols-3'>
+<li>ET<span class='c-blue'>は</span> あたま<span class='c-red'>が</span> 大きいです。</li>
+<li>パンダ<span class='c-blue'>は</span> め<span class='c-red'>が</span> かわいいです。</li>
+</ol>
+
+<div class='minipage'> 
+
+
+ボブ<span class='c-blue'>は</span>
+<span class='brace-group'>
+<table class='tex-table'>
+<tr><th>BODY PARTS</th></tr>
+<tr><td><ruby>目<rt>め</rt></ruby></td></tr>
+<tr><td><ruby>耳<rt>みみ</rt></ruby></td></tr>
+<tr><td><ruby>手<rt>て</rt></ruby></td></tr>
+<tr><td><ruby>足<rt>あし</rt></ruby></td></tr>
+</table>
+</span>
+が ADJです
+
+
+
+</div>
+<div class='minipage'> 
+
+
+ボブ<span class='c-blue'>は</span>
+<span class='brace-group'>
+<table class='tex-table'>
+<tr><th>IDIOMATIC</th></tr>
+<tr><td><ruby>背<rt>せ</rt></ruby><span class='c-red'>が</span> たかいです</td></tr>
+<tr><td><em>tall</em></td></tr>
+<tr><td><ruby>背<rt>せ</rt></ruby><span class='c-red'>が</span> ひくいです</td></tr>
+<tr><td><em>short</em></td></tr>
+<tr><td><ruby>頭<rt>あたま</rt></ruby><span class='c-red'>が</span> いいです</td></tr>
+<tr><td><em>smart</em></td></tr>
+</table>
+</span>
+
+
+
+<ol class='enum' start='3'>
+<li>日本<span class='c-blue'>は</span> すし<span class='c-red'>が</span> おいしいです。</li>
+</ol>
+</div></div></div>
+<div class='blockbox'><div class='block-title'>Note:</div><div class='block-body'><span class='spts'>
+<ol class='enum multicols-2'>
+<li>おおきいです (い) - big</li>
+<li>ちいさいです (い) - small</li>
+<li>ながいです (い) - long</li>
+<li>みじかいです (い) - short (not for the height)</li>
+</ol>
+</span></div></div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>2 / 6</div>
+</section>
+<section class='slide' id='s3'>
+<h2 class='frametitle'>7.3: て-form: Adjectives and です</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'><span class='spts'>
+We learned how to connect verbs using the て-forms. Adjectives and です in their て-form can also be combined with other predicates:</span>
+<ol class='enum'>
+<li>い-Adjectives: たか<s>いです</s> → たか<span class='c-red'>くて</span></li>
+<li>な-Adjectives: しずか<s>です</s> → しずか<span class='c-red'>で</span></li>
+<li>Irr.-Adjectives: いい<s>です</s> → よ<span class='c-red'>くて</span></li>
+<li>〜です → 〜<span class='c-red'>で</span></li>
+</ol></div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><span class='spts'>
+<ol class='enum'>
+<li>ピザはやすくて、おいしいです。</li>
+<li>マイアミ<ruby>大学<rt>だいがく</rt></ruby>は、しずかで、きれいです。</li>
+<li>ボブさんは、私のクラスメートで、ともだちです。</li>
+</ol>
+</span></div></div>
+<div class='blockbox'><div class='block-title'>Note:</div><div class='block-body'><span class='spts'>
+If an adjective is given as the first predicate of a compound, it can sound like a reason:
+<ol class='enum'>
+<li>このカフェは、コーヒーがおいしくて、よく きます。</li>
+<li>このレストランは、ハンバーガーがおいしくて、だいすきです。</li>
+</ol>
+</span></div></div>
+
+</div>
+<div class='practiceblock'>
+<div class='block-title'>Turn the following adjectives / です into a te-form:</div>
+<div class='block-body practice-body'>
+<ol class='practice-list'>
+  <li><span class='c-red'>イ</span>-adj: <ruby>高<rt>たか</rt></ruby>い &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-red'>イ</span>-adj: <ruby>暑<rt>あつ</rt></ruby>い &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-blue'>ナ</span>-adj: <ruby>静<rt>しず</rt></ruby>か &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-blue'>ナ</span>-adj: ひま &nbsp;→ <span class='blank'></span></li>
+  <li><strong>です</strong>: <ruby>学生<rt>がくせい</rt></ruby>です &nbsp;→ <span class='blank'></span></li>
+</ol>
+</div>
+</div>
+<div class='slide-counter'>3 / 6</div>
+</section>
+<section class='slide' id='s4'>
+<h2 class='frametitle'>7.4: <strong class='fmb'>V.stem</strong>+に いく/くる/かえる</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'><strong class='fmb'>V.stem</strong>+に can specify <span class='c-red'>a purpose</span> with <em>go/come/return</em> expressions:<br>
+[Direction-<span class='c-blue'>に</span> <strong class='fmb'>V.stem</strong>+<span class='c-red'>に</span> いく/くる/かえる] || <strong class='fmb'>V.stem</strong> → <span class='c-red'>たべ</span><s>ます</s> / <span class='c-red'>のみ</span><s>ます</s></div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><span class='small'>
+<ol class='enum'>
+<li>りょう<span class='c-blue'>に</span> ごはんを たべ<span class='c-red'>に</span> かえります。</li>
+<li>アップタウン<span class='c-blue'>に</span> えいがを み<span class='c-red'>に</span> いきましょう。</li>
+<li>ボブは 一時に ゲームを し<span class='c-red'>に</span> きます。</li>
+</ol>
+</span></div></div>
+<div class='blockbox'><div class='block-title'>Note:</div><div class='block-body'>A location of an event is marked by 〜で. However, in this construction, the meaming is `<em>going/coming/returning</em> ``<span class='c-red'>to</span>'' <em>a location to do something</em>'. Thus, the location is added as a goal: <strong class='fmb'>place</strong>-<span class='c-blue'>に</span>.</div></div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>4 / 6</div>
+</section>
+<section class='slide' id='s5'>
+<h2 class='frametitle'>7.5: Counting people: ひとり, ふたり and ＃-にん</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'><ul class='itm'>
+<li>[<sub>SENTENCE</sub> ... (<span class='c-blue'>#</span>+<span class='c-red'>Counter</span>) Noun-(Prt.) (<span class='c-blue'>#</span>+<span class='c-red'>Counter</span>) ...]</li>
+<li>[(<span class='c-blue'>さん</span><span class='c-red'>にん</span>) おとうとが (<span class='c-blue'>さん</span><span class='c-red'>にん</span>) います]</li>
+</ul></div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><span class='fns'>
+<table class='tex-table'>
+<tr><th>1</th><th><span class='c-red'>ひとり</span></th><th>6</th><th><span class='c-blue'>ろく</span><span class='c-red'>にん</span></th></tr>
+<tr><td>2</td><td><span class='c-red'>ふたり</span></td><td>7</td><td><span class='c-blue'>しち</span>/<span class='c-blue'>なな</span><span class='c-red'>にん</span></td></tr>
+<tr><td>3</td><td><span class='c-blue'>さん</span><span class='c-red'>にん</span></td><td>8</td><td><span class='c-blue'>はち</span><span class='c-red'>にん</span></td></tr>
+<tr><td>4</td><td><span class='c-blue'>よ</span><span class='c-red'>にん</span></td><td>9</td><td><span class='c-blue'>きゅう</span><span class='c-red'>にん</span></td></tr>
+<tr><td>5</td><td><span class='c-blue'>ご</span><span class='c-red'>にん</span></td><td>10</td><td><span class='c-blue'>じゅう</span><span class='c-red'>にん</span></td></tr>
+<tr><td></td><td></td><td>11</td><td><span class='c-blue'>じゅういち</span><span class='c-red'>にん</span></td></tr>
+<tr><td></td><td></td><td>12</td><td><span class='c-blue'>じゅうに</span><span class='c-red'>にん</span></td></tr>
+<tr><td>100</td><td><span class='c-blue'>ひゃく</span><span class='c-red'>にん</span></td><td>1000</td><td><span class='c-blue'>せん</span><span class='c-red'>にん</span></td></tr>
+<tr><td>10000</td><td><span class='c-blue'>いちまん</span><span class='c-red'>にん</span></td><td></td><td></td></tr>
+</table>
+</span></div></div>
+<div class='blockbox'><div class='block-title'>Note:</div><div class='block-body'>The first two; ひとり(1)/ふたり(2) are Japanese aboriginal expressions. In kanji, numbers are simply added to 人:
+ <ruby>一人<rt><span class='c-red'>ひとり</span></rt></ruby> <ruby>二人<rt><span class='c-red'>ふたり</span></rt></ruby> <ruby>三人<rt><span class='c-blue'>さん</span><span class='c-red'>にん</span></rt></ruby> <ruby>四人<rt><span class='c-blue'>よ</span><span class='c-red'>にん</span></rt></ruby> and etc.</div></div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>5 / 6</div>
+</section>
+<section class='slide' id='s6'>
+<h2 class='frametitle'>7.6: Kanji / 漢字 (新しい漢字)</h2>
+<div class='kanjiblock'>
+<div class='block-title'>Click each kanji for details on Kanshudo</div>
+<div class='block-body'>
+<ul class='kanji-grid'>
+<li><a class="k" href="https://www.kanshudo.com/kanji/京" target="_blank" rel="noopener">京</a><span class="gnum">59</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/子" target="_blank" rel="noopener">子</a><span class="gnum">60</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/小" target="_blank" rel="noopener">小</a><span class="gnum">61</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/会" target="_blank" rel="noopener">会</a><span class="gnum">62</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/社" target="_blank" rel="noopener">社</a><span class="gnum">63</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/父" target="_blank" rel="noopener">父</a><span class="gnum">64</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/母" target="_blank" rel="noopener">母</a><span class="gnum">65</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/高" target="_blank" rel="noopener">高</a><span class="gnum">66</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/校" target="_blank" rel="noopener">校</a><span class="gnum">67</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/毎" target="_blank" rel="noopener">毎</a><span class="gnum">68</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/語" target="_blank" rel="noopener">語</a><span class="gnum">69</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/文" target="_blank" rel="noopener">文</a><span class="gnum">70</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/帰" target="_blank" rel="noopener">帰</a><span class="gnum">71</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/入" target="_blank" rel="noopener">入</a><span class="gnum">72</span></li>
+</ul>
+</div>
+</div>
+<div class='slide-counter'>6 / 6</div>
+</section>
+</main>
+</body>
+</html>

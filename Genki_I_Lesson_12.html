@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genki I - Lesson 12 (Feeling Ill)</title>
+<style>
+:root {
+  --rose-fg: #b34155; --rose-bg: #f7d8de; --rose-light: #fce8eb;
+  --green-fg: #2f7d3e; --green-bg: #cce8d1; --green-light: #e8f4eb;
+  --blue-fg: #2a4f7c; --blue-bg: #d4dfee; --blue-light: #ecf1f8;
+  --orange-fg: #b35900; --orange-bg: #ffd9a8; --orange-light: #fff1de;
+  --purple-fg: #6b3fa0; --purple-bg: #e0d4ef; --purple-light: #f3edfa;
+  --ink: #1a1a1a; --ink-soft: #555;
+}
+* { box-sizing: border-box; }
+body { font-family: "Hiragino Sans","Yu Gothic","Noto Sans CJK JP","Helvetica Neue",Arial,sans-serif; color: var(--ink); margin: 0; background: #f4f4f6; line-height: 1.55; }
+.deck-head { background: var(--rose-fg); color: white; padding: 18px 28px; }
+.deck-head h1 { margin: 0; font-size: 1.6rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.deck { max-width: 1100px; margin: 0 auto; padding: 24px 16px 48px; }
+.slide { background: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); padding: 24px 28px; margin-bottom: 28px; position: relative; }
+.frametitle { font-size: 1.35rem; font-weight: 700; color: var(--rose-fg); border-bottom: 2px solid var(--rose-bg); padding-bottom: 10px; margin: 0 0 16px; white-space: nowrap; overflow-x: auto; overflow-y: hidden; }
+.alertblock, .exampleblock, .blockbox, .practiceblock, .kanjiblock { border-radius: 6px; margin: 14px 0; overflow: hidden; }
+.alertblock { background: var(--rose-light); border: 1px solid var(--rose-bg); }
+.alertblock > .block-title { background: var(--rose-fg); color: white; }
+.exampleblock { background: var(--green-light); border: 1px solid var(--green-bg); }
+.exampleblock > .block-title { background: var(--green-fg); color: white; }
+.blockbox { background: var(--blue-light); border: 1px solid var(--blue-bg); }
+.blockbox > .block-title { background: var(--blue-fg); color: white; }
+.practiceblock { background: var(--orange-light); border: 1px solid var(--orange-bg); }
+.practiceblock > .block-title { background: var(--orange-fg); color: white; }
+.kanjiblock { background: var(--purple-light); border: 1px solid var(--purple-bg); }
+.kanjiblock > .block-title { background: var(--purple-fg); color: white; }
+.block-title { padding: 6px 12px; font-weight: 600; font-size: 0.95rem; }
+.block-body { padding: 12px 16px; font-size: 0.93rem; }
+.block-body p { margin: 0.4em 0; }
+.block-body ul, .block-body ol { margin: 0.45em 0 0.45em 0; padding-left: 1.6em; }
+.block-body li { margin: 0.28em 0; }
+.item-label { display: inline-block; min-width: 1.5em; font-weight: 600; color: var(--ink-soft); margin-right: 0.4em; }
+ul.itm li::marker { color: var(--rose-fg); }
+ol.enum li::marker { font-weight: 600; color: var(--ink-soft); }
+.c-red { color: #d23047; font-weight: 600; }
+.c-blue { color: #2a59a8; font-weight: 600; }
+.c-brown { color: #8a5a2b; font-weight: 600; }
+.sc { font-variant: small-caps; font-size: 0.85em; letter-spacing: 0.05em; }
+s { text-decoration: line-through; text-decoration-color: #c33; text-decoration-thickness: 2px; }
+sub, sup { font-size: 0.7em; }
+.fmb { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-weight: 600; padding: 0 2px; }
+.framebox { display: inline-block; border: 1.5px solid var(--ink); border-radius: 3px; padding: 1px 6px; font-weight: 600; background: white; }
+ruby rt { font-size: 0.55em; color: var(--ink-soft); }
+.multicols { columns: 2; column-gap: 1.4em; }
+.multicols-2 { columns: 2; }
+.multicols-3 { columns: 3; }
+.multicols-4 { columns: 4; }
+ul.multicols-2, ol.multicols-2 { columns: 2; column-gap: 1.4em; }
+ul.multicols-3, ol.multicols-3 { columns: 3; column-gap: 1.2em; }
+ul.multicols-2 li, ol.multicols-2 li,
+ul.multicols-3 li, ol.multicols-3 li { break-inside: avoid-column; }
+.multicols ul, .multicols ol { break-inside: avoid-column; margin-top: 0; }
+.multicols li { break-inside: avoid-column; }
+.cols-wrap { display: flex; gap: 12px; flex-wrap: wrap; }
+.col { flex: 1 1 40%; }
+.minipage { display: inline-block; vertical-align: top; }
+.center { text-align: center; }
+.spts { font-size: 0.78em; }
+.fns  { font-size: 0.86em; }
+.small { font-size: 0.92em; }
+.large { font-size: 1.1em; }
+.Large { font-size: 1.25em; }
+table.tex-table { border-collapse: collapse; margin: 6px 0; font-size: 0.88em; }
+table.tex-table th, table.tex-table td { border: 1px solid #999; padding: 4px 8px; vertical-align: middle; text-align: center; }
+table.tex-table th { background: #f4f4f4; font-weight: 600; }
+.writing-line { height: 1px; background: #b88a4a; margin: 18px 0; }
+.practice-body { padding-top: 4px; padding-bottom: 4px; }
+.slide-counter { position: absolute; bottom: 8px; right: 14px; font-size: 0.78rem; color: var(--ink-soft); }
+.nav-bar { position: sticky; top: 0; background: rgba(255,255,255,0.96); border-bottom: 1px solid #ddd; padding: 8px 16px; z-index: 100; font-size: 0.85rem; }
+.nav-bar a { color: var(--rose-fg); margin-right: 14px; text-decoration: none; font-weight: 500; white-space: nowrap; }
+.nav-bar a:hover { text-decoration: underline; }
+
+.brace-group {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+  padding: 0.2em 1.0em;
+  margin: 0.1em 0;
+  vertical-align: middle;
+}
+.brace-group > * {
+  display: inline-block;
+}
+.brace-group::before,
+.brace-group::after {
+  content: "";
+  position: absolute;
+  top: 0.1em;
+  bottom: 0.1em;
+  width: 0.9em;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  pointer-events: none;
+}
+.brace-group::before {
+  left: 0;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 100' preserveAspectRatio='none'><path d='M 9 0 C 6 0 5 2 5 8 V 45 C 5 48 4 50 0 50 C 4 50 5 52 5 55 V 92 C 5 98 6 100 9 100' stroke='%231a1a1a' stroke-width='0.9' fill='none' /></svg>");
+}
+.brace-group::after {
+  right: 0;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 100' preserveAspectRatio='none'><path d='M 1 0 C 4 0 5 2 5 8 V 45 C 5 48 6 50 10 50 C 6 50 5 52 5 55 V 92 C 5 98 4 100 1 100' stroke='%231a1a1a' stroke-width='0.9' fill='none' /></svg>");
+}
+.brace-group table.tex-table { border: none; }
+.brace-group table.tex-table th,
+.brace-group table.tex-table td { border: none; padding: 0 8px; text-align: left; }
+
+.kanji-grid { display: flex; flex-wrap: wrap; gap: 12px; margin: 8px 0 4px; padding: 0; list-style: none; }
+.kanji-grid li { display: inline-flex; flex-direction: column; align-items: center; padding: 8px 10px 4px; background: white; border: 1px solid var(--purple-bg); border-radius: 6px; min-width: 52px; }
+.kanji-grid a.k { color: var(--purple-fg); text-decoration: none; font-size: 1.7rem; font-weight: 600; line-height: 1; padding: 2px 4px; border-radius: 3px; transition: background 0.15s; }
+.kanji-grid a.k:hover { background: var(--purple-bg); }
+.kanji-grid .gnum { font-size: 0.62rem; color: var(--ink-soft); margin-top: 4px; }
+.tex-image { max-width: 100%; height: auto; display: block; margin: 8px auto; }
+.bare-block { margin: 14px 0; }
+.bare-block > .block-body { padding: 4px 4px; }
+@media (max-width: 600px) {
+  .frametitle { font-size: 1.05rem; }
+  .deck-head h1 { font-size: 1.2rem; }
+  .deck { padding: 12px 8px 32px; }
+  .slide { padding: 16px 14px; }
+}
+
+.practice-list { margin: 6px 0 0 1.4em; padding: 0; }
+.practice-list li { margin: 8px 0; }
+.blank { display: inline-block; min-width: 240px; border-bottom: 1px solid #b88a4a; height: 1.2em; vertical-align: bottom; }
+</style>
+</head>
+<body>
+<header class="deck-head"><h1>Genki I - Lesson 12 (Feeling Ill)</h1></header>
+<nav class="nav-bar"><a href="#s1">Slide 12.1</a><a href="#s2">Slide 12.2</a><a href="#s3">Slide 12.3</a><a href="#s4">Slide 12.4</a><a href="#s5">Slide 12.5</a><a href="#s6">Slide 12.6</a><a href="#s7">Slide 12.7</a></nav>
+<main class="deck">
+<section class='slide' id='s1'>
+<h2 class='frametitle'>12.1 <strong class='fmb'>... Pred<sub>plain</sub></strong>+んです: It is (because/just) that ...</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'><strong class='fmb'>... Pred<sub>plain</sub></strong>+んです (NP/な-Adj+です→ 〜なんです)
+
+It introduces an explanation and etc.,: <em>It is (because/just) that</em> ...</div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><ol class='enum'>
+<li>ごめんなさい、バスが<ruby>遅<rt>おく</rt></ruby>れた<span class='c-red'>んです</span>。(おくれる/to be late)</li>
+<li>え、たけしさんと ケンカした<span class='c-red'>んです</span>か</li>
+<li>夏休み、日本に行く<span class='c-red'>んです</span>よ。</li>
+<li>日本は <ruby>楽<rt>たの</rt></ruby>しかった<span class='c-red'>んです</span>よ。</li>
+<li>私は オタクなんです。</li>
+<li>私は <ruby>有名<rt>ゆうめい</rt></ruby>なんです。</li>
+</ol></div></div>
+<div class='blockbox'><div class='block-title'>Note:</div><div class='block-body'><ol class='enum'>
+<li>〜んです can be used to start conversation (to welcome questions friendlily).</li>
+<li>〜んです<span class='c-red'>か</span> can be used to seek for confirmation or explanation.</li>
+<li>In the written language 〜のです is used instead of 〜んです.</li>
+</ol></div></div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>1 / 7</div>
+</section>
+<section class='slide' id='s2'>
+<h2 class='frametitle'>12.2: <strong class='fmb'>Pred<sub>stem</sub></strong>+すぎ(る)(ます): Pred. excessively</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'><ul class='itm'>
+<li><span class='item-label'>V:</span> のみ<s>ます</s>+すぎ(る)(ます)</li>
+<li><span class='item-label'>Adj:</span> ふる<s>い</s>+すぎ(る)(ます)<br>
+しずか<s>な</s>+すぎ(る)(ます)</li>
+</ul></div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><ol class='enum'>
+<li>きのう、コーヒーを飲みすぎました。</li>
+<li>クッキーを 食べすぎました。</li>
+<li>この車は、たかすぎます。</li>
+<li>山田さんは、しずかすぎます。</li>
+</ol></div></div>
+<div class='blockbox'><div class='block-title'>Note:</div><div class='block-body'><ol class='enum'>
+<li>すぎる is a <em>ru</em>-verb that means <em>to pass/surpass</em></li>
+<li>(DOの) <strong class='fmb'>V<sub>stem</sub></strong>+すぎです(よ) can be used to caution about excessiveness.</li>
+</ol></div></div>
+<div class='practiceblock'>
+<div class='block-title'>Derive the Pred.stem+すぎる form for each verb:</div>
+<div class='block-body practice-body'>
+<ol class='practice-list'>
+  <li><span class='c-red'>る</span>-verb: <ruby>食<rt>た</rt></ruby>べる &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-red'>る</span>-verb: <ruby>見<rt>み</rt></ruby>る &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-blue'>う</span>-verb: <ruby>飲<rt>の</rt></ruby>む &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-blue'>う</span>-verb: <ruby>働<rt>はたら</rt></ruby>く &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-brown'>Irregular</span>: する &nbsp;→ <span class='blank'></span></li>
+</ol>
+</div>
+</div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>2 / 7</div>
+</section>
+<section class='slide' id='s3'>
+<h2 class='frametitle'>12.3: 〜ほうがいいです, it is better for you (not) to ...</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'><ul class='itm'>
+<li>Affirmative: V<sub><span class='sc'>plain.<span class='c-blue'>past</span></span></sub>＋ほうがいいです:<br> <span class='c-red'>たべた</span>ほうがいいです `It is better for you to eat'</li>
+<li>Nagative: V<sub><span class='sc'>plain.<span class='c-blue'>present</span></span></sub>＋ほうがいいです: <br> <span class='c-red'>たべない</span>ほうがいいで `It is better for you not to eat'</li>
+</ul></div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><ol class='enum'>
+<li>毎日、勉強したほうがいいですよ。</li>
+<li>水を 飲んだほうがいいですよ。</li>
+<li>おさけは のまないほうがいいですよ。</li>
+</ol></div></div>
+<div class='blockbox'><div class='block-title'>Note:</div><div class='block-body'>〜ほうがいいです is not negated. 〜ほうがよかったですcan be said, but it does not happen often.</div></div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>3 / 7</div>
+</section>
+<section class='slide' id='s4'>
+<h2 class='frametitle'>12.4: <strong class='fmb'>... Pred<sub>plain</sub></strong>+ので ..., because, therefore</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'>(reason) ので (result/situation) = (reason), <em>therefore</em> (result/situation)</div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><ol class='enum'>
+<li>よく コーヒーを飲むので、コーヒーメイカーを買いました。</li>
+<li>あまり 寝なかったので、ねむたいです。</li>
+<li>寒いので、家にいましょう。</li>
+<li>アニメが好きなので、日本語が勉強したいです。</li>
+<li>学生なので、いそがしいです。</li>
+</ol></div></div>
+<div class='blockbox'><div class='block-title'>Note:</div><div class='block-body'><ul class='itm'>
+<li>use a plain form with ので: <strong class='fmb'>... Pred<sub>plain</sub></strong>+ので</li>
+<li><strong class='fmb'>... Pred<sub>plain</sub></strong>+ので is slightly more formal sounding than 〜から</li>
+<li>〜だ (〜だ and な-adjectives) becomes 〜なので</li>
+</ul></div></div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>4 / 7</div>
+</section>
+<section class='slide' id='s5'>
+<h2 class='frametitle'>12.5:<strong class='fmb'>V.な</strong>ければいけません: <em>must</em> verb/<em>be</em> ...</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'><ol class='enum'>
+<li>たべな<s>い</s>+ければいけ(ない)/(ません) - must eat ...</li>
+<li>おいしくな<s>い</s>+ければいけ(ない)/(ません) - must be delicious</li>
+<li>学生じゃな<s>い</s>+ければいけ(ない)/(ません) - must be a student</li>
+</ol></div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><ol class='enum'>
+<li>毎日、やさいを たべなければいけません。</li>
+<li>日本語のテストのべんきょうしなければいけません。</li>
+<li>元気じゃなければいけません。</li>
+<li>マイアミ大学の学生じゃなければいけません。</li>
+</ol></div></div>
+<div class='blockbox'><div class='block-title'>Note:</div><div class='block-body'><ol class='enum'>
+<li>〜な<span class='c-red'>ければ</span>いけ(ない)/(ません) phonetically reduced as 〜な<span class='c-red'>きゃ</span>いけ(ない)/(ません)</li>
+<li>The past forms are &nbsp;な<s>い</s>+ければいけ(なかった)/(ませんでした) but no ＊〜いけます.</li>
+<li>Remember and compare `must not' (〜てはいけません) expressions.</li>
+</ol></div></div>
+<div class='practiceblock'>
+<div class='block-title'>Derive the V-なければいけません form for each verb:</div>
+<div class='block-body practice-body'>
+<ol class='practice-list'>
+  <li><span class='c-red'>る</span>-verb: <ruby>食<rt>た</rt></ruby>べる &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-red'>る</span>-verb: <ruby>起<rt>お</rt></ruby>きる &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-blue'>う</span>-verb: <ruby>飲<rt>の</rt></ruby>む &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-blue'>う</span>-verb: <ruby>書<rt>か</rt></ruby>く &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-brown'>Irregular</span>: する &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-brown'>Irregular</span>: <ruby>来<rt>く</rt></ruby>る &nbsp;→ <span class='blank'></span></li>
+</ol>
+</div>
+</div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>5 / 7</div>
+</section>
+<section class='slide' id='s6'>
+<h2 class='frametitle'>12.6: <strong class='fmb'>Pred<sub><span class='sc'>plain</span></sub></strong>＋でしょう: Probably ...</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'><ol class='enum'>
+<li><strong class='fmb'>Pred<sub><span class='sc'>plain.present</span></sub></strong>＋でしょう - Probably, ...</li>
+<li>With 〜です (な-Adj and NPです) → がくせい/しずか <strong class='fmb'>でしょう</strong></li>
+</ol></div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><ol class='enum multicols-2'>
+<li>あの人は 学生でしょう。</li>
+<li>あの人は 学生じゃないでしょう。</li>
+<li>ボブは ビールを 飲むでしょう。</li>
+<li>ボブは にくを たべないでしょう。</li>
+<li>ボブは 日本に行ったでしょう。</li>
+<li>ボブは 日本に行かなかったでしょう。</li>
+<li>ボブのりょうりは おいしいでしょう。</li>
+</ol></div></div>
+<div class='blockbox'><div class='block-title'>Note:</div><div class='block-body'><ol class='enum'>
+<li>〜でしょうか can invite one's opinion (or just a polite way of asking Q's).</li>
+<li>〜だろう is the plain form of 〜でしょう. (e.g., 〜だろう＋とおもいます。)</li>
+<li>〜でしょ？ can be used to seek confirmation.</li>
+</ol></div></div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>6 / 7</div>
+</section>
+<section class='slide' id='s7'>
+<h2 class='frametitle'>12.7: Kanji / 漢字 (新しい漢字)</h2>
+<div class='kanjiblock'>
+<div class='block-title'>Click each kanji for details on Kanshudo</div>
+<div class='block-body'>
+<ul class='kanji-grid'>
+<li><a class="k" href="https://www.kanshudo.com/kanji/昔" target="_blank" rel="noopener">昔</a><span class="gnum">132</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/々" target="_blank" rel="noopener">々</a><span class="gnum">133</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/神" target="_blank" rel="noopener">神</a><span class="gnum">134</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/早" target="_blank" rel="noopener">早</a><span class="gnum">135</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/起" target="_blank" rel="noopener">起</a><span class="gnum">136</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/牛" target="_blank" rel="noopener">牛</a><span class="gnum">137</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/使" target="_blank" rel="noopener">使</a><span class="gnum">138</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/働" target="_blank" rel="noopener">働</a><span class="gnum">139</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/連" target="_blank" rel="noopener">連</a><span class="gnum">140</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/別" target="_blank" rel="noopener">別</a><span class="gnum">141</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/度" target="_blank" rel="noopener">度</a><span class="gnum">142</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/赤" target="_blank" rel="noopener">赤</a><span class="gnum">143</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/青" target="_blank" rel="noopener">青</a><span class="gnum">144</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/色" target="_blank" rel="noopener">色</a><span class="gnum">145</span></li>
+</ul>
+</div>
+</div>
+<div class='slide-counter'>7 / 7</div>
+</section>
+</main>
+</body>
+</html>

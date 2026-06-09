@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genki I - Lesson 10 (Winter Vacation Plans)</title>
+<style>
+:root {
+  --rose-fg: #b34155; --rose-bg: #f7d8de; --rose-light: #fce8eb;
+  --green-fg: #2f7d3e; --green-bg: #cce8d1; --green-light: #e8f4eb;
+  --blue-fg: #2a4f7c; --blue-bg: #d4dfee; --blue-light: #ecf1f8;
+  --orange-fg: #b35900; --orange-bg: #ffd9a8; --orange-light: #fff1de;
+  --purple-fg: #6b3fa0; --purple-bg: #e0d4ef; --purple-light: #f3edfa;
+  --ink: #1a1a1a; --ink-soft: #555;
+}
+* { box-sizing: border-box; }
+body { font-family: "Hiragino Sans","Yu Gothic","Noto Sans CJK JP","Helvetica Neue",Arial,sans-serif; color: var(--ink); margin: 0; background: #f4f4f6; line-height: 1.55; }
+.deck-head { background: var(--rose-fg); color: white; padding: 18px 28px; }
+.deck-head h1 { margin: 0; font-size: 1.6rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.deck { max-width: 1100px; margin: 0 auto; padding: 24px 16px 48px; }
+.slide { background: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); padding: 24px 28px; margin-bottom: 28px; position: relative; }
+.frametitle { font-size: 1.35rem; font-weight: 700; color: var(--rose-fg); border-bottom: 2px solid var(--rose-bg); padding-bottom: 10px; margin: 0 0 16px; white-space: nowrap; overflow-x: auto; overflow-y: hidden; }
+.alertblock, .exampleblock, .blockbox, .practiceblock, .kanjiblock { border-radius: 6px; margin: 14px 0; overflow: hidden; }
+.alertblock { background: var(--rose-light); border: 1px solid var(--rose-bg); }
+.alertblock > .block-title { background: var(--rose-fg); color: white; }
+.exampleblock { background: var(--green-light); border: 1px solid var(--green-bg); }
+.exampleblock > .block-title { background: var(--green-fg); color: white; }
+.blockbox { background: var(--blue-light); border: 1px solid var(--blue-bg); }
+.blockbox > .block-title { background: var(--blue-fg); color: white; }
+.practiceblock { background: var(--orange-light); border: 1px solid var(--orange-bg); }
+.practiceblock > .block-title { background: var(--orange-fg); color: white; }
+.kanjiblock { background: var(--purple-light); border: 1px solid var(--purple-bg); }
+.kanjiblock > .block-title { background: var(--purple-fg); color: white; }
+.block-title { padding: 6px 12px; font-weight: 600; font-size: 0.95rem; }
+.block-body { padding: 12px 16px; font-size: 0.93rem; }
+.block-body p { margin: 0.4em 0; }
+.block-body ul, .block-body ol { margin: 0.45em 0 0.45em 0; padding-left: 1.6em; }
+.block-body li { margin: 0.28em 0; }
+.item-label { display: inline-block; min-width: 1.5em; font-weight: 600; color: var(--ink-soft); margin-right: 0.4em; }
+ul.itm li::marker { color: var(--rose-fg); }
+ol.enum li::marker { font-weight: 600; color: var(--ink-soft); }
+.c-red { color: #d23047; font-weight: 600; }
+.c-blue { color: #2a59a8; font-weight: 600; }
+.c-brown { color: #8a5a2b; font-weight: 600; }
+.sc { font-variant: small-caps; font-size: 0.85em; letter-spacing: 0.05em; }
+s { text-decoration: line-through; text-decoration-color: #c33; text-decoration-thickness: 2px; }
+sub, sup { font-size: 0.7em; }
+.fmb { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-weight: 600; padding: 0 2px; }
+.framebox { display: inline-block; border: 1.5px solid var(--ink); border-radius: 3px; padding: 1px 6px; font-weight: 600; background: white; }
+ruby rt { font-size: 0.55em; color: var(--ink-soft); }
+.multicols { columns: 2; column-gap: 1.4em; }
+.multicols-2 { columns: 2; }
+.multicols-3 { columns: 3; }
+.multicols-4 { columns: 4; }
+ul.multicols-2, ol.multicols-2 { columns: 2; column-gap: 1.4em; }
+ul.multicols-3, ol.multicols-3 { columns: 3; column-gap: 1.2em; }
+ul.multicols-2 li, ol.multicols-2 li,
+ul.multicols-3 li, ol.multicols-3 li { break-inside: avoid-column; }
+.multicols ul, .multicols ol { break-inside: avoid-column; margin-top: 0; }
+.multicols li { break-inside: avoid-column; }
+.cols-wrap { display: flex; gap: 12px; flex-wrap: wrap; }
+.col { flex: 1 1 40%; }
+.minipage { display: inline-block; vertical-align: top; }
+.center { text-align: center; }
+.spts { font-size: 0.78em; }
+.fns  { font-size: 0.86em; }
+.small { font-size: 0.92em; }
+.large { font-size: 1.1em; }
+.Large { font-size: 1.25em; }
+table.tex-table { border-collapse: collapse; margin: 6px 0; font-size: 0.88em; }
+table.tex-table th, table.tex-table td { border: 1px solid #999; padding: 4px 8px; vertical-align: middle; text-align: center; }
+table.tex-table th { background: #f4f4f4; font-weight: 600; }
+.writing-line { height: 1px; background: #b88a4a; margin: 18px 0; }
+.practice-body { padding-top: 4px; padding-bottom: 4px; }
+.slide-counter { position: absolute; bottom: 8px; right: 14px; font-size: 0.78rem; color: var(--ink-soft); }
+.nav-bar { position: sticky; top: 0; background: rgba(255,255,255,0.96); border-bottom: 1px solid #ddd; padding: 8px 16px; z-index: 100; font-size: 0.85rem; }
+.nav-bar a { color: var(--rose-fg); margin-right: 14px; text-decoration: none; font-weight: 500; white-space: nowrap; }
+.nav-bar a:hover { text-decoration: underline; }
+
+.brace-group {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+  padding: 0.2em 1.0em;
+  margin: 0.1em 0;
+  vertical-align: middle;
+}
+.brace-group > * {
+  display: inline-block;
+}
+.brace-group::before,
+.brace-group::after {
+  content: "";
+  position: absolute;
+  top: 0.1em;
+  bottom: 0.1em;
+  width: 0.9em;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  pointer-events: none;
+}
+.brace-group::before {
+  left: 0;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 100' preserveAspectRatio='none'><path d='M 9 0 C 6 0 5 2 5 8 V 45 C 5 48 4 50 0 50 C 4 50 5 52 5 55 V 92 C 5 98 6 100 9 100' stroke='%231a1a1a' stroke-width='0.9' fill='none' /></svg>");
+}
+.brace-group::after {
+  right: 0;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 100' preserveAspectRatio='none'><path d='M 1 0 C 4 0 5 2 5 8 V 45 C 5 48 6 50 10 50 C 6 50 5 52 5 55 V 92 C 5 98 4 100 1 100' stroke='%231a1a1a' stroke-width='0.9' fill='none' /></svg>");
+}
+.brace-group table.tex-table { border: none; }
+.brace-group table.tex-table th,
+.brace-group table.tex-table td { border: none; padding: 0 8px; text-align: left; }
+
+.kanji-grid { display: flex; flex-wrap: wrap; gap: 12px; margin: 8px 0 4px; padding: 0; list-style: none; }
+.kanji-grid li { display: inline-flex; flex-direction: column; align-items: center; padding: 8px 10px 4px; background: white; border: 1px solid var(--purple-bg); border-radius: 6px; min-width: 52px; }
+.kanji-grid a.k { color: var(--purple-fg); text-decoration: none; font-size: 1.7rem; font-weight: 600; line-height: 1; padding: 2px 4px; border-radius: 3px; transition: background 0.15s; }
+.kanji-grid a.k:hover { background: var(--purple-bg); }
+.kanji-grid .gnum { font-size: 0.62rem; color: var(--ink-soft); margin-top: 4px; }
+.tex-image { max-width: 100%; height: auto; display: block; margin: 8px auto; }
+.bare-block { margin: 14px 0; }
+.bare-block > .block-body { padding: 4px 4px; }
+@media (max-width: 600px) {
+  .frametitle { font-size: 1.05rem; }
+  .deck-head h1 { font-size: 1.2rem; }
+  .deck { padding: 12px 8px 32px; }
+  .slide { padding: 16px 14px; }
+}
+
+.practice-list { margin: 6px 0 0 1.4em; padding: 0; }
+.practice-list li { margin: 8px 0; }
+.blank { display: inline-block; min-width: 240px; border-bottom: 1px solid #b88a4a; height: 1.2em; vertical-align: bottom; }
+</style>
+</head>
+<body>
+<header class="deck-head"><h1>Genki I - Lesson 10 (Winter Vacation Plans)</h1></header>
+<nav class="nav-bar"><a href="#s1">Slide 10.1</a><a href="#s2">Slide 10.2</a><a href="#s3">Slide 10.3</a><a href="#s4">Slide 10.4</a><a href="#s5">Slide 10.5</a><a href="#s6">Slide 10.6</a><a href="#s7">Slide 10.7</a><a href="#s8">Slide 10.8</a></nav>
+<main class="deck">
+<section class='slide' id='s1'>
+<h2 class='frametitle'>10.1: Comparative, A is ADJ than B</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'><ol class='enum'>
+<li>A<strong class='fmb'><span class='c-red'>のほうが</span></strong> B<strong class='fmb'><span class='c-blue'>より</span></strong> ADJ = A <span class='c-red'>is more</span> ADJ <span class='c-blue'>than</span> B</li>
+<li>AとBと どちら<strong class='fmb'><span class='c-red'>のほうが</span></strong> ADJ か = A and B, which one is ADJ?</li>
+</ol></div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><ol class='enum'>
+<li>日本のほうが アメリカより小さいです。</li>
+<li>スカイラインのほうが ゴールドスターより おいしいです。</li>
+<li>お茶のほうが コーヒーより 好きです。</li>
+<li>私は やきゅうのほうが サッカーより 上手です。</li>
+</ol></div></div>
+<div class='blockbox'><div class='block-title'>Note:</div><div class='block-body'><ol class='enum'>
+<li>`ほう' means `direction'. It is as if `ほう' is placing an arrow sigh toward the one that has a greater quality: A ←  is more ADJ than B.</li>
+<li>あかいのとあおいのと どちらのほうが いいですか<br>
+あかいの<span class='c-red'>のほうが</span> あおいの<span class='c-blue'>より</span> いいですか</li>
+<li>たべるのとねるのと どちらのほうが すきですか<br>
+たべる<span class='c-red'>ほうが</span> ねる<span class='c-blue'>より</span> すきですか</li>
+</ol></div></div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>1 / 8</div>
+</section>
+<section class='slide' id='s2'>
+<h2 class='frametitle'>10.2: Superlative, A is most ADJ among/in the set of B</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'><strong class='fmb'>Bの<ruby>中<rt>なか</rt></ruby>で</strong> A<strong class='fmb'><span class='c-red'>が いちばん</span></strong> ADJ = A is most ADJ in the group of B</div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><ol class='enum'>
+<li>やさいの中で ブロッコリーが いちばん おいしいです。</li>
+<li>のみものの中で コーヒーがいちばん すきです。</li>
+<li>ゲームの中で マリオブラザースが いちばん とくいです。</li>
+</ol></div></div>
+<div class='blockbox'><div class='block-title'>Note:</div><div class='block-body'>〜の中で is idiomatically interpreted as `inside the set/group of 〜'</div></div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>2 / 8</div>
+</section>
+<section class='slide' id='s3'>
+<h2 class='frametitle'>10.3: Adv/Noun + NO, the Adj one, mine, yours, etc.</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'>When the interpretation is clear, <strong class='fmb'>ADJ/NOUN+の</strong> can be a reduced nominal expression.</div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><ol class='enum'>
+<li>私の車は [白いの]です。/My car is the white one.</li>
+<li>私の車は [日本の]です。/My car is a Japanese one.</li>
+<li>私のかばんは あの[きれい<span class='c-red'>な</span>の]です。/My bag is that clean one.</li>
+<li>あの[古いの]が[私の]です/That old one is mine.</li>
+<li>メリーはトムのクッキーが好きです。私は[ボブの]が好きです<br> Mary likes Tom's cookie and I like Bob's.</li>
+</ol></div></div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>3 / 8</div>
+</section>
+<section class='slide' id='s4'>
+<h2 class='frametitle'>10.4: V.<sub><span class='sc'>dict</span></sub>+つもりだ...  to intend to V</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'><strong class='fmb'>V.<sub>DICT</sub></strong>+つもりだ = `to intend to V'</div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><ol class='enum'>
+<li>あした、べんきょう<strong class='fmb'>する</strong>つもりです</li>
+<li>あした、べんきょう<strong class='fmb'>しない</strong>つもりです `I don't intend to ...'</li>
+</ol></div></div>
+<div class='blockbox'><div class='block-title'>Note:</div><div class='block-body'>As for ...しないと思います。Negate the embedded verb for `... not to intend to ...'</div></div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>4 / 8</div>
+</section>
+<section class='slide' id='s5'>
+<h2 class='frametitle'>10.5: 〜く/に なる, <em>to become</em> ADJ/Noun</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'><ul class='itm'>
+<li><span class='item-label'>い</span> あつ<strong class='fmb'>い</strong>  → あつ<strong class='fmb'>く</strong>なる</li>
+<li><span class='item-label'>な</span> しずか<strong class='fmb'>な</strong> → しずか<strong class='fmb'>に</strong>なる</li>
+<li><span class='item-label'>です</span> <ruby>先生<rt>せんせい</rt></ruby><strong class='fmb'>です</strong> → 先生<strong class='fmb'>に</strong>なる</li>
+</ul></div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><ol class='enum'>
+<li>オハイオは<ruby>六月<rt>ろくがつ</rt></ruby>に あつくなります。</li>
+<li>オックスフォードは なつ しずかになります。</li>
+<li>私は 2002年に先生になりました。</li>
+</ol></div></div>
+<div class='blockbox'><div class='block-title'>Note:</div><div class='block-body'><ruby>日本語<rt>にほんご</rt></ruby>が <span class='c-red'><ruby>前<rt>まえ</rt></ruby>より</span> 好きになりました。(<span class='c-red'>more than before</span>)</div></div>
+<div class='practiceblock'>
+<div class='block-title'>Derive the 〜く/に なる form for each adjective:</div>
+<div class='block-body practice-body'>
+<ol class='practice-list'>
+  <li><span class='c-red'>イ</span>-adj: <ruby>寒<rt>さむ</rt></ruby>い &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-red'>イ</span>-adj: <ruby>大<rt>おお</rt></ruby>きい &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-blue'>ナ</span>-adj: <ruby>元気<rt>げんき</rt></ruby> &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-blue'>ナ</span>-adj: きれい &nbsp;→ <span class='blank'></span></li>
+</ol>
+</div>
+</div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>5 / 8</div>
+</section>
+<section class='slide' id='s6'>
+<h2 class='frametitle'>10.6: Wh.noun+か/も</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'>Remember なにか たべましょう/<em>Let's eat something</em> and なにも たべません/Won't eat anything. These can be extended to だれ and どこ:
+
+<table class='tex-table'>
+<tr><th></th><th>なに/thing</th><th>だれ/person</th><th>どこ/place</th></tr>
+<tr><td>か (some〜)</td><td>なにか<strong class='fmb'>＿</strong></td><td>だれか<strong class='fmb'>＿</strong></td><td>どこか<strong class='fmb'>＿</strong></td></tr>
+<tr><td>も (not ... any〜)</td><td>なに<strong class='fmb'>＿</strong>も</td><td>だれ<strong class='fmb'>＿</strong>も</td><td>どこ<strong class='fmb'>＿</strong>も</td></tr>
+</table>
+
+<ul class='itm'>
+<li>か and も replaces は/が/を.</li>
+<li>If there is に, へ , と or で to be used with these expressions, place it where the box is.</li>
+</ul></div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><ol class='enum multicols-2'>
+<li>どこ<span class='c-red'>か</span><strong class='fmb'>に</strong> いきましょう。somewhere</li>
+<li>どこ<strong class='fmb'>に</strong><span class='c-blue'>も</span> いきません。not anywhere</li>
+<li>だれ<span class='c-red'>か</span><strong class='fmb'>と</strong> あった？ someone</li>
+<li>だれ<strong class='fmb'>に</strong><span class='c-blue'>も</span> あわなかった。not anyone</li>
+</ol></div></div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>6 / 8</div>
+</section>
+<section class='slide' id='s7'>
+<h2 class='frametitle'>10.7: Instrumental 〜で</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'>〜で can convey the means of transportation or the instrument that you use to do something</div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><ol class='enum'>
+<li>しんかんせん<strong class='fmb'>で</strong> おおさかに いきます。</li>
+<li>げんこうを <strong class='fmb'>コンピュータ</strong>で 書かないでください。</li>
+<li>ジミ・ヘンドリックスは は<strong class='fmb'>で</strong> ギターを ひきました。</li>
+</ol></div></div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>7 / 8</div>
+</section>
+<section class='slide' id='s8'>
+<h2 class='frametitle'>10.8: Kanji / 漢字 (新しい漢字)</h2>
+<div class='kanjiblock'>
+<div class='block-title'>Click each kanji for details on Kanshudo</div>
+<div class='block-body'>
+<ul class='kanji-grid'>
+<li><a class="k" href="https://www.kanshudo.com/kanji/住" target="_blank" rel="noopener">住</a><span class="gnum">102</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/正" target="_blank" rel="noopener">正</a><span class="gnum">103</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/年" target="_blank" rel="noopener">年</a><span class="gnum">104</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/売" target="_blank" rel="noopener">売</a><span class="gnum">105</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/買" target="_blank" rel="noopener">買</a><span class="gnum">106</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/町" target="_blank" rel="noopener">町</a><span class="gnum">107</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/長" target="_blank" rel="noopener">長</a><span class="gnum">108</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/道" target="_blank" rel="noopener">道</a><span class="gnum">109</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/雪" target="_blank" rel="noopener">雪</a><span class="gnum">110</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/立" target="_blank" rel="noopener">立</a><span class="gnum">111</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/自" target="_blank" rel="noopener">自</a><span class="gnum">112</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/夜" target="_blank" rel="noopener">夜</a><span class="gnum">113</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/朝" target="_blank" rel="noopener">朝</a><span class="gnum">114</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/持" target="_blank" rel="noopener">持</a><span class="gnum">115</span></li>
+</ul>
+</div>
+</div>
+<div class='slide-counter'>8 / 8</div>
+</section>
+</main>
+</body>
+</html>

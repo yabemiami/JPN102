@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genki I - Lesson 9 (Kabuki)</title>
+<style>
+:root {
+  --rose-fg: #b34155; --rose-bg: #f7d8de; --rose-light: #fce8eb;
+  --green-fg: #2f7d3e; --green-bg: #cce8d1; --green-light: #e8f4eb;
+  --blue-fg: #2a4f7c; --blue-bg: #d4dfee; --blue-light: #ecf1f8;
+  --orange-fg: #b35900; --orange-bg: #ffd9a8; --orange-light: #fff1de;
+  --purple-fg: #6b3fa0; --purple-bg: #e0d4ef; --purple-light: #f3edfa;
+  --ink: #1a1a1a; --ink-soft: #555;
+}
+* { box-sizing: border-box; }
+body { font-family: "Hiragino Sans","Yu Gothic","Noto Sans CJK JP","Helvetica Neue",Arial,sans-serif; color: var(--ink); margin: 0; background: #f4f4f6; line-height: 1.55; }
+.deck-head { background: var(--rose-fg); color: white; padding: 18px 28px; }
+.deck-head h1 { margin: 0; font-size: 1.6rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.deck { max-width: 1100px; margin: 0 auto; padding: 24px 16px 48px; }
+.slide { background: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); padding: 24px 28px; margin-bottom: 28px; position: relative; }
+.frametitle { font-size: 1.35rem; font-weight: 700; color: var(--rose-fg); border-bottom: 2px solid var(--rose-bg); padding-bottom: 10px; margin: 0 0 16px; white-space: nowrap; overflow-x: auto; overflow-y: hidden; }
+.alertblock, .exampleblock, .blockbox, .practiceblock, .kanjiblock { border-radius: 6px; margin: 14px 0; overflow: hidden; }
+.alertblock { background: var(--rose-light); border: 1px solid var(--rose-bg); }
+.alertblock > .block-title { background: var(--rose-fg); color: white; }
+.exampleblock { background: var(--green-light); border: 1px solid var(--green-bg); }
+.exampleblock > .block-title { background: var(--green-fg); color: white; }
+.blockbox { background: var(--blue-light); border: 1px solid var(--blue-bg); }
+.blockbox > .block-title { background: var(--blue-fg); color: white; }
+.practiceblock { background: var(--orange-light); border: 1px solid var(--orange-bg); }
+.practiceblock > .block-title { background: var(--orange-fg); color: white; }
+.kanjiblock { background: var(--purple-light); border: 1px solid var(--purple-bg); }
+.kanjiblock > .block-title { background: var(--purple-fg); color: white; }
+.block-title { padding: 6px 12px; font-weight: 600; font-size: 0.95rem; }
+.block-body { padding: 12px 16px; font-size: 0.93rem; }
+.block-body p { margin: 0.4em 0; }
+.block-body ul, .block-body ol { margin: 0.45em 0 0.45em 0; padding-left: 1.6em; }
+.block-body li { margin: 0.28em 0; }
+.item-label { display: inline-block; min-width: 1.5em; font-weight: 600; color: var(--ink-soft); margin-right: 0.4em; }
+ul.itm li::marker { color: var(--rose-fg); }
+ol.enum li::marker { font-weight: 600; color: var(--ink-soft); }
+.c-red { color: #d23047; font-weight: 600; }
+.c-blue { color: #2a59a8; font-weight: 600; }
+.c-brown { color: #8a5a2b; font-weight: 600; }
+.sc { font-variant: small-caps; font-size: 0.85em; letter-spacing: 0.05em; }
+s { text-decoration: line-through; text-decoration-color: #c33; text-decoration-thickness: 2px; }
+sub, sup { font-size: 0.7em; }
+.fmb { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-weight: 600; padding: 0 2px; }
+.framebox { display: inline-block; border: 1.5px solid var(--ink); border-radius: 3px; padding: 1px 6px; font-weight: 600; background: white; }
+ruby rt { font-size: 0.55em; color: var(--ink-soft); }
+.multicols { columns: 2; column-gap: 1.4em; }
+.multicols-2 { columns: 2; }
+.multicols-3 { columns: 3; }
+.multicols-4 { columns: 4; }
+ul.multicols-2, ol.multicols-2 { columns: 2; column-gap: 1.4em; }
+ul.multicols-3, ol.multicols-3 { columns: 3; column-gap: 1.2em; }
+ul.multicols-2 li, ol.multicols-2 li,
+ul.multicols-3 li, ol.multicols-3 li { break-inside: avoid-column; }
+.multicols ul, .multicols ol { break-inside: avoid-column; margin-top: 0; }
+.multicols li { break-inside: avoid-column; }
+.cols-wrap { display: flex; gap: 12px; flex-wrap: wrap; }
+.col { flex: 1 1 40%; }
+.minipage { display: inline-block; vertical-align: top; }
+.center { text-align: center; }
+.spts { font-size: 0.78em; }
+.fns  { font-size: 0.86em; }
+.small { font-size: 0.92em; }
+.large { font-size: 1.1em; }
+.Large { font-size: 1.25em; }
+table.tex-table { border-collapse: collapse; margin: 6px 0; font-size: 0.88em; }
+table.tex-table th, table.tex-table td { border: 1px solid #999; padding: 4px 8px; vertical-align: middle; text-align: center; }
+table.tex-table th { background: #f4f4f4; font-weight: 600; }
+.writing-line { height: 1px; background: #b88a4a; margin: 18px 0; }
+.practice-body { padding-top: 4px; padding-bottom: 4px; }
+.slide-counter { position: absolute; bottom: 8px; right: 14px; font-size: 0.78rem; color: var(--ink-soft); }
+.nav-bar { position: sticky; top: 0; background: rgba(255,255,255,0.96); border-bottom: 1px solid #ddd; padding: 8px 16px; z-index: 100; font-size: 0.85rem; }
+.nav-bar a { color: var(--rose-fg); margin-right: 14px; text-decoration: none; font-weight: 500; white-space: nowrap; }
+.nav-bar a:hover { text-decoration: underline; }
+
+.brace-group {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+  padding: 0.2em 1.0em;
+  margin: 0.1em 0;
+  vertical-align: middle;
+}
+.brace-group > * {
+  display: inline-block;
+}
+.brace-group::before,
+.brace-group::after {
+  content: "";
+  position: absolute;
+  top: 0.1em;
+  bottom: 0.1em;
+  width: 0.9em;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  pointer-events: none;
+}
+.brace-group::before {
+  left: 0;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 100' preserveAspectRatio='none'><path d='M 9 0 C 6 0 5 2 5 8 V 45 C 5 48 4 50 0 50 C 4 50 5 52 5 55 V 92 C 5 98 6 100 9 100' stroke='%231a1a1a' stroke-width='0.9' fill='none' /></svg>");
+}
+.brace-group::after {
+  right: 0;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 100' preserveAspectRatio='none'><path d='M 1 0 C 4 0 5 2 5 8 V 45 C 5 48 6 50 10 50 C 6 50 5 52 5 55 V 92 C 5 98 4 100 1 100' stroke='%231a1a1a' stroke-width='0.9' fill='none' /></svg>");
+}
+.brace-group table.tex-table { border: none; }
+.brace-group table.tex-table th,
+.brace-group table.tex-table td { border: none; padding: 0 8px; text-align: left; }
+
+.kanji-grid { display: flex; flex-wrap: wrap; gap: 12px; margin: 8px 0 4px; padding: 0; list-style: none; }
+.kanji-grid li { display: inline-flex; flex-direction: column; align-items: center; padding: 8px 10px 4px; background: white; border: 1px solid var(--purple-bg); border-radius: 6px; min-width: 52px; }
+.kanji-grid a.k { color: var(--purple-fg); text-decoration: none; font-size: 1.7rem; font-weight: 600; line-height: 1; padding: 2px 4px; border-radius: 3px; transition: background 0.15s; }
+.kanji-grid a.k:hover { background: var(--purple-bg); }
+.kanji-grid .gnum { font-size: 0.62rem; color: var(--ink-soft); margin-top: 4px; }
+.tex-image { max-width: 100%; height: auto; display: block; margin: 8px auto; }
+.bare-block { margin: 14px 0; }
+.bare-block > .block-body { padding: 4px 4px; }
+@media (max-width: 600px) {
+  .frametitle { font-size: 1.05rem; }
+  .deck-head h1 { font-size: 1.2rem; }
+  .deck { padding: 12px 8px 32px; }
+  .slide { padding: 16px 14px; }
+}
+
+.practice-list { margin: 6px 0 0 1.4em; padding: 0; }
+.practice-list li { margin: 8px 0; }
+.blank { display: inline-block; min-width: 240px; border-bottom: 1px solid #b88a4a; height: 1.2em; vertical-align: bottom; }
+</style>
+</head>
+<body>
+<header class="deck-head"><h1>Genki I - Lesson 9 (Kabuki)</h1></header>
+<nav class="nav-bar"><a href="#s1">Slide 9.1</a><a href="#s2">Slide 9.2</a><a href="#s3">Slide 9.3</a><a href="#s4">Slide 9.4</a><a href="#s5">Slide 9.5</a></nav>
+<main class="deck">
+<section class='slide' id='s1'>
+<h2 class='frametitle'>9.1: Short Forms - Past Tense Plain Forms</h2>
+<div class='alertblock'><div class='block-title'><span class='fns'>Short Forms - Plain Forms</span></div><div class='block-body'>Verbs:
+
+<ul class='itm multicols-2'>
+<li><span class='item-label'>る</span> <span class='spts'>- Past.Aff</span> <span class='spts'>- Past.Neg</span><br> 
+V.た Vなかった<br>
+たべた たべなかった<br> たべ<s>ます</s>/た/なかった
+<ul class='itm'>
+<li><span class='c-red'>て-forms → Past Aff. Plain Form:
+<strong class='fmb'>V.て/で</strong> → <strong class='fmb'>V.た/だ</strong></span></li>
+</ul></li>
+<li><span class='item-label'>う</span> <ol class='enum'>
+<li><span class='c-blue'>Past.Aff</span> <span class='c-blue'>Past.Neg</span><br> 
+<strong class='fmb'>V.て/で</strong> → <strong class='fmb'>V.た/だ</strong> V.<strong class='fmb'>C</strong>[a]なかった<br>
+のんで→のんだ nam(<span class='c-red'>anakatta</span>)<br> のまなかった</li>
+<li><span class='c-blue'>〜わなかった <span class='spts'>- Past.Neg</span></span><br>
+V.<strong class='fmb'>...[V]</strong>[wa]なかった<br>
+...[a/u/i/o](<span class='c-red'>(wa)nakatta</span>)<br> <span class='spts'>かう/かわなかった - いう/いわなかった <br>おもう/おもわなかった</span>
+</span></li>
+</ol></li>
+<li><span class='item-label'>Irr.</span> <ul class='itm multicols-2'>
+<li><span class='item-label'>する</span> <span class='spts'>- Past.Aff</span> <span class='spts'>- Past.Neg</span><br> 
+して→した しなかった<br></li>
+<li><span class='item-label'>くる</span> <span class='spts'>- Past.Aff</span> <span class='spts'>- Past.Neg</span><br>
+きて→きた こなかった<br></li>
+<li><span class='item-label'>ある</span> <span class='spts'>- Past.Aff</span> <span class='spts'>- Past.Neg</span><br> 
+あって→あった なかった<br></li>
+</ul></li>
+</ul></div></div>
+<div class='alertblock'><div class='block-title'><span class='fns'>Short Forms - Plain Forms</span></div><div class='block-body'><span class='small'>Adjective and です:
+
+<ul class='itm multicols-2'>
+<li><span class='item-label'>い</span> <span class='spts'>- Past.Aff</span> <span class='spts'>- Past.Neg</span><br> 
+ADJ.かった ADJ.くなかった<br>
+ふるかった ふるくなかった<br> - ふる<strong class='fmb'>かった/くなかった</strong><s>です</s></li>
+<li><span class='item-label'>な</span> <span class='spts'>- Past.Aff</span> <span class='spts'>- Past.Neg</span><br> 
+ADJ.だった ADJ.じゃなかった<br>
+しずかだった しずかじゃなかった<br></li>
+<li><span class='item-label'>です</span> <span class='spts'>- Past.Aff</span> <span class='spts'>- Past.Neg</span><br> 
+〜 だった 〜 じゃなかった<br>
+<ruby>俺<rt>おれ</rt></ruby>だった <ruby>俺<rt>おれ</rt></ruby>じゃなかった<br></li>
+</ul>
+</span></div></div>
+<div class='blockbox'><div class='block-title'>Note:</div><div class='block-body'><span class='spts'>
+<ol class='enum'>
+<li>In causal speech, no interrogative 〜か as before, but だった, does not get omitted as its present tense counter part, だ:
+<ol class='enum'>
+<li>きのうは ひまだった<s><span class='c-red'>か</span></s>？</li>
+<li>山田さんは しずかなこども だった<s><span class='c-red'>か</span></s>？
+</span></li>
+</ol></li>
+<li>Keep the original tense of the expressions inside と思っています/いっていました
+<ol class='enum'>
+<li>メリーさんは日本に行くと言っていました。</li>
+<li>メリーさんは日本に行ったと言っていました。
+</span></li>
+</ol></li>
+</ol>
+</span></div></div>
+<div class='practiceblock'>
+<div class='block-title'>Derive plain past (affirmative / negative) for each verb:</div>
+<div class='block-body practice-body'>
+<ol class='practice-list'>
+  <li><span class='c-red'>る</span>-verb: <ruby>食<rt>た</rt></ruby>べる  (aff/neg) &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-red'>る</span>-verb: <ruby>寝<rt>ね</rt></ruby>る  (aff/neg) &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-blue'>う</span>-verb: <ruby>行<rt>い</rt></ruby>く  (aff/neg) &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-blue'>う</span>-verb: <ruby>読<rt>よ</rt></ruby>む  (aff/neg) &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-brown'>Irregular</span>: する  (aff/neg) &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-brown'>Irregular</span>: <ruby>来<rt>く</rt></ruby>る  (aff/neg) &nbsp;→ <span class='blank'></span></li>
+</ol>
+</div>
+</div>
+</div>
+<div class='slide-counter'>1 / 5</div>
+</section>
+<section class='slide' id='s2'>
+<h2 class='frametitle'>9.2: Relative Clause: [ .... <strong class='fmb'>Pred.plain</strong>]+NOUN</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'><span class='fns'>A sentence ending with a predicate in a plain form can be used to modify a noun:<br></span>
+[ .... <strong class='fmb'>Pred.plain</strong>]+NOUN</div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><ol class='enum multicols-2'>
+<li>[きょう みる<ruby>映画<rt>えいが</rt></ruby>]は なんですか。</li>
+<li>[きのう みた<ruby>映画<rt>えいが</rt></ruby>]は なんですか。</li>
+<li>[ブーツを はいている人]は ボブです。</li>
+<li>[ブーツを はいていた人]は トムです。</li>
+<li>[にくをたべない人]が すきです。</li>
+<li>[ふぐをたべた人]は <ruby>死<rt>し</rt></ruby>にました。</li>
+<li>[ふぐをたべなかった人]は <ruby>元気<rt>げんき</rt></ruby>です。</li>
+<li>せが たかい人が すきです。</li>
+<li>やさしくなかった人が きらいです。</li>
+<li>きのう 元気だった<ruby>学生<rt>がくせい</rt></ruby>は ボブです。</li>
+<li>元気じゃなかった学生は トムです。</li>
+<li>きのう リーダーだった学生は ボブです。</li>
+<li><span class='spts'>きのう リーダーじゃなかった学生は ボブです。</span></li>
+<li>きょう リーダー<span class='c-red'>の</span>学生は ボブです。</li>
+<li>きょう げんき<span class='c-red'>な</span>学生は ボブです。
+
+</span></li>
+</ol></div></div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>2 / 5</div>
+</section>
+<section class='slide' id='s3'>
+<h2 class='frametitle'>9.3: Negative Perfective `... have not .... yet ...'</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'><span class='fns'>
+(まだ) 〜て/ない/いません/ is the only way to convey negative perfective while the simple past tense (mostly with chage-of-state verbs), as おきました/おきた, can convey simple past and positive perfective interpretations (see Note): <br>まだ  <strong class='fmb'>V.て</strong>＋いません `... <em>have not</em> 〜<em>ed yet</em> '
+</span></div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><span class='fns'>
+<ol class='enum'>
+<li>まだ しゅくだいを していません。</li>
+<li>まだ あさごはんを たべていません。</li>
+</ol>
+</span></div></div>
+<div class='blockbox'><div class='block-title'>Note:</div><div class='block-body'><span class='fns'>
+もう means `<em>already</em>'. Because the Japanese past tense is capable to convey perfective interpretation. もう can be with past tensed verbs (easier with change-of-state verbs):
+<ol class='enum'>
+<li>もう おきました。`... already woke up'</li>
+<li>もう おきています。`... already have woken up'</li>
+</ol>
+</span></div></div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>3 / 5</div>
+</section>
+<section class='slide' id='s4'>
+<h2 class='frametitle'>9.4: <strong class='fmb'>Reason</strong>から、Result</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'>(explanation)から、(<span class='c-red'>situation</span>)。NOT
+[<span class='c-red'>situation</span>], <em>because</em> [explanation]<br>
+ = [explanation], <em>therefore</em>, [<span class='c-red'>situation</span>]</div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><ol class='enum'>
+<li>おいしいから、ピザが好き。</li>
+<li>テストがあるから、<ruby>勉強<rt>べんきょう</rt></ruby>する。</li>
+<li>テストがあったから、ねなかった。</li>
+<li>べんきょうしませんでしたかた、むずかしかったです。</li>
+</ol></div></div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>4 / 5</div>
+</section>
+<section class='slide' id='s5'>
+<h2 class='frametitle'>9.5: Kanji / 漢字 (新しい漢字)</h2>
+<div class='kanjiblock'>
+<div class='block-title'>Click each kanji for details on Kanshudo</div>
+<div class='block-body'>
+<ul class='kanji-grid'>
+<li><a class="k" href="https://www.kanshudo.com/kanji/午" target="_blank" rel="noopener">午</a><span class="gnum">87</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/後" target="_blank" rel="noopener">後</a><span class="gnum">88</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/前" target="_blank" rel="noopener">前</a><span class="gnum">89</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/名" target="_blank" rel="noopener">名</a><span class="gnum">90</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/白" target="_blank" rel="noopener">白</a><span class="gnum">91</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/雨" target="_blank" rel="noopener">雨</a><span class="gnum">92</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/書" target="_blank" rel="noopener">書</a><span class="gnum">93</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/友" target="_blank" rel="noopener">友</a><span class="gnum">94</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/間" target="_blank" rel="noopener">間</a><span class="gnum">95</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/家" target="_blank" rel="noopener">家</a><span class="gnum">96</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/話" target="_blank" rel="noopener">話</a><span class="gnum">97</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/少" target="_blank" rel="noopener">少</a><span class="gnum">98</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/古" target="_blank" rel="noopener">古</a><span class="gnum">99</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/知" target="_blank" rel="noopener">知</a><span class="gnum">100</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/来" target="_blank" rel="noopener">来</a><span class="gnum">101</span></li>
+</ul>
+</div>
+</div>
+<div class='slide-counter'>5 / 5</div>
+</section>
+</main>
+</body>
+</html>
